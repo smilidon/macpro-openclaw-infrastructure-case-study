@@ -88,3 +88,5 @@ production certification or a zero-risk claim.
 - [Evidence and Limits](evidence.md) — bounded results and provenance limits
 - [Multi-Agent Topology](multi-agent-topology.md) — route gates, data boundaries, and enforcement tests
 - [Qwen3.5-4B Short-Task Qualification](../evidence/qwen35-4b-short-task-qualification-2026-08-20.md) — manual candidate boundary and non-deployment state
+
+See also: [Chat recovery and handback](chat-recovery.md).
